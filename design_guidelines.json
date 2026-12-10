@@ -1,0 +1,258 @@
+{
+  "project_title": "SP Creative Studio - Cinematic Agency Platform",
+  "archetype": "ARCHETYPE 5: LUXURY & CINEMATIC FUSION",
+  "theme_strategy": {
+    "default_mode": "dark",
+    "persistence": "localStorage (key: 'sp-theme')",
+    "toggle_mechanism": "Global floating or navbar theme toggle supporting instantaneous dark/light re-skinning",
+    "palettes": {
+      "dark": {
+        "background": "#100D18",
+        "secondary": "#211A30",
+        "accent": "#A78BFA",
+        "text": "#FFFFFF",
+        "muted": "#B7AFC5",
+        "card_bg": "rgba(33, 26, 48, 0.72)",
+        "card_border": "rgba(167, 139, 250, 0.18)",
+        "highlight": "#C4B5FD",
+        "glow": "rgba(167, 139, 250, 0.25)"
+      },
+      "light": {
+        "background": "#FAF8FF",
+        "secondary": "#EEE8F8",
+        "accent": "#7652B5",
+        "text": "#30243D",
+        "muted": "#877D91",
+        "card_bg": "rgba(238, 232, 248, 0.8)",
+        "card_border": "rgba(118, 82, 181, 0.22)",
+        "highlight": "#5E3E96",
+        "glow": "rgba(118, 82, 181, 0.15)"
+      }
+    }
+  },
+  "typography": {
+    "font_family_display": "'Cormorant Garamond', 'Playfair Display', serif",
+    "font_family_sans": "'Plus Jakarta Sans', 'Outfit', sans-serif",
+    "font_family_mono": "'JetBrains Mono', monospace",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight uppercase",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl font-normal tracking-tight",
+    "h3": "text-xl sm:text-2xl font-medium tracking-tight",
+    "h4": "text-lg sm:text-xl font-medium",
+    "body": "text-base leading-relaxed",
+    "meta_label": "text-xs font-mono uppercase tracking-[0.25em]"
+  },
+  "brand_identity": {
+    "brand_name": "SP CREATIVE STUDIO",
+    "tagline": "We Turn Creative Ideas Into Digital Experiences",
+    "monogram_text": "SP",
+    "sub_badge": "5555",
+    "typography_lockup": "SP CREATIVE STUDIO • 5555",
+    "contact": {
+      "phone": "+91 7796536781",
+      "phone_raw": "7796536781",
+      "email": "shivpvt5555@gmail.com",
+      "location": "Chinchwad, Pune, Maharashtra, India",
+      "instagram": "https://instagram.com/shiv_pawar5555",
+      "instagram_handle": "@shiv_pawar5555",
+      "whatsapp": "https://wa.me/917796536781"
+    }
+  },
+  "pages_architecture": [
+    {
+      "id": "home",
+      "route": "/",
+      "name": "Home",
+      "sections": [
+        "Kinetic Hero with line-by-line masked typography & cinema video preview backdrop",
+        "Curated Metrics & Editorial Ticker Marquee",
+        "Agency Introduction & The 5555 Creative Philosophy",
+        "Featured Services Interactive Showcase (6 Core Capabilities)",
+        "Curated Selected Works (Cinematic Reels, AI Models, Web Experientials)",
+        "Why Choose SP Studio (Asymmetric Bento Grid with Film Grain)",
+        "Client Testimonials Carousel & Verdicts",
+        "Immersive Project Enquiry CTA Section"
+      ]
+    },
+    {
+      "id": "about",
+      "route": "/about",
+      "name": "About Us",
+      "sections": [
+        "Hero Narrative: The SP Genesis & Digital Avant-Garde",
+        "Our Mission & Vision Pillars",
+        "Creative Director Statement (Shiv Pawar & The 5555 Standard)",
+        "The Aesthetic Triad: Story, Technology & High Polish",
+        "Studio Gear & Production Workflow Highlights"
+      ]
+    },
+    {
+      "id": "services",
+      "route": "/services",
+      "name": "Services",
+      "cards": [
+        {
+          "title": "Video Editing",
+          "subtitle": "Cinematic films, viral reels & brand commercials",
+          "tags": ["Color Grading", "Sound Design", "4K Mastering", "Reels/Shorts"]
+        },
+        {
+          "title": "Social Media Posts",
+          "subtitle": "High-conversion Instagram carousels, stories & visual campaigns",
+          "tags": ["Brand Grid Architecture", "Viral Formats", "Engagement Design"]
+        },
+        {
+          "title": "AI Model Videos",
+          "subtitle": "Hyper-realistic virtual fashion models & luxury commercial ads",
+          "tags": ["Virtual Talent", "Runway Generation", "Product Clones"]
+        },
+        {
+          "title": "Digital Marketing",
+          "subtitle": "End-to-end performance marketing, meta ads & growth engines",
+          "tags": ["Media Buying", "Creative Strategy", "ROI Funnels"]
+        },
+        {
+          "title": "Web Development",
+          "subtitle": "Award-grade corporate websites, high-speed portfolios & web apps",
+          "tags": ["React / Next.js", "Tailwind CSS", "Motion UI", "SEO"]
+        },
+        {
+          "title": "Graphic Design",
+          "subtitle": "Bespoke monogram logos, brand identity systems & editorial print",
+          "tags": ["Brand Guidelines", "Visual Identity", "Vector Suites"]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "route": "/projects",
+      "name": "Projects",
+      "categories": [
+        "All Projects",
+        "Cinematic Videos",
+        "AI Model Videos",
+        "Website Demos"
+      ]
+    },
+    {
+      "id": "testimonials",
+      "route": "/testimonials",
+      "name": "Testimonials",
+      "sections": [
+        "Verified Client Reviews Grid with Rating Stars & Project Badges",
+        "Interactive 'Submit a Review' Modal / Form"
+      ]
+    },
+    {
+      "id": "process",
+      "route": "/process",
+      "name": "Our Process",
+      "steps": [
+        {"step": "01", "name": "Discussion & Discovery", "desc": "Decoding brand tone, strategic vision and audience dynamics."},
+        {"step": "02", "name": "Planning & Pre-Production", "desc": "Moodboarding, script treatment, architecture wireframes and prompt engineering."},
+        {"step": "03", "name": "Creative Production", "desc": "Cinematic shooting, AI synthesis, audio mastery and high-precision development."},
+        {"step": "04", "name": "Final Delivery & Launch", "desc": "Polished handoff, multi-format export, QA and analytics tracking."}
+      ]
+    },
+    {
+      "id": "faq",
+      "route": "/faq",
+      "name": "FAQ",
+      "features": "Interactive animated Accordion covering turnaround times, AI ethics, revisions, pricing models and project handoffs"
+    },
+    {
+      "id": "contact",
+      "route": "/contact",
+      "name": "Contact Us",
+      "features": "Full interactive enquiry form with Name, Email, Phone, Service Picker, Budget Tier, Project Details, direct WhatsApp launcher, and location details (Chinchwad Pune)"
+    }
+  ],
+  "image_urls": {
+    "cinematic_video_hero": {
+      "url": "https://images.unsplash.com/photo-1781127445077-c948a9dd0ca4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxjaW5lbWF0aWMlMjB2aWRlbyUyMHByb2R1Y3Rpb24lMjBzdHVkaW98ZW58MHx8fHwxNzk2ODA0ODExfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Professional Arri cinema camera with moody purple-lit studio rig for hero & video editing section"
+    },
+    "cinematic_camera_rig": {
+      "url": "https://images.unsplash.com/photo-1781127445124-25a44a673bc1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxjaW5lbWF0aWMlMjB2aWRlbyUyMHByb2R1Y3Rpb24lMjBzdHVkaW98ZW58MHx8fHwxNzk2ODA0ODExfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Cinema camera with lens monitor in dark lighting for portfolio videos"
+    },
+    "studio_stage_lighting": {
+      "url": "https://images.unsplash.com/photo-1762028894947-427157955fea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxjaW5lbWF0aWMlMjB2aWRlbyUyMHByb2R1Y3Rpb24lMjBzdHVkaW98ZW58MHx8fHwxNzk2ODA0ODExfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Professional studio stage overhead lights with dramatic atmosphere"
+    },
+    "ai_fashion_model_hero": {
+      "url": "https://images.unsplash.com/photo-1611042553484-d61f84d22784?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwyfHxmYXNoaW9uJTIwbW9kZWwlMjBzdHVkaW98ZW58MHx8fHwxNzk2ODA0ODExfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Editorial fashion model portrait with dramatic studio lighting for AI Model Videos card"
+    },
+    "ai_model_portrait_dark": {
+      "url": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwbW9kZWwlMjBzdHVkaW98ZW58MHx8fHwxNzk2ODA0ODExfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Haute couture high fashion portrait for AI fashion campaigns"
+    },
+    "ai_model_monochrome": {
+      "url": "https://images.unsplash.com/photo-1633381521050-26bb467d9d5a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHxmYXNoaW9uJTIwbW9kZWwlMjBzdHVkaW98ZW58MHx8fHwxNzk2ODA0ODExfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Artistic high contrast black and white model portrait"
+    },
+    "web_development_mockup_1": {
+      "url": "https://images.unsplash.com/photo-1615750173609-2fbf12fd1d2d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBkaWdpdGFsJTIwYWdlbmN5JTIwbGFwdG9wJTIwbW9ja3Vwc3xlbnwwfHx8fDE3OTY4MDQ4MTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Clean laptop setup displaying digital project for Web Development preview"
+    },
+    "web_development_mockup_2": {
+      "url": "https://images.unsplash.com/photo-1604074131665-7a4b13870ab4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBkaWdpdGFsJTIwYWdlbmN5JTIwbGFwdG9wJTIwbW9ja3Vwc3xlbnwwfHx8fDE3OTY4MDQ4MTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Premium desk workspace with sleek laptop showing modern branding"
+    }
+  },
+  "interactive_elements": {
+    "loading_intro": "Animated SP logo splash screen with intertwined monogram SVG, smooth scale and fade-out reveal",
+    "theme_switch": "Global Dark/Light toggle button with sun/moon icon and smooth transition",
+    "floating_whatsapp": "Subtle pulsing floating badge at bottom-right linking directly to https://wa.me/917796536781",
+    "contact_direct_links": "Clickable phone ('tel:7796536781') and email ('mailto:shivpvt5555@gmail.com')",
+    "portfolio_filters": "Categorical tabs with dynamic count badges and animated transitions"
+  },
+  "testing_strategy": {
+    "data_testids_required": [
+      "navbar",
+      "nav-link-home",
+      "nav-link-about",
+      "nav-link-services",
+      "nav-link-projects",
+      "nav-link-testimonials",
+      "nav-link-process",
+      "nav-link-faq",
+      "nav-link-contact",
+      "theme-toggle-btn",
+      "nav-cta-talk-btn",
+      "mobile-menu-btn",
+      "hero-headline",
+      "hero-explore-projects-btn",
+      "hero-contact-btn",
+      "floating-whatsapp-btn",
+      "service-card-video-editing",
+      "service-card-social-media",
+      "service-card-ai-model-videos",
+      "service-card-digital-marketing",
+      "service-card-web-development",
+      "service-card-graphic-design",
+      "project-filter-all",
+      "project-filter-cinematic",
+      "project-filter-ai",
+      "project-filter-website",
+      "contact-form",
+      "contact-input-name",
+      "contact-input-email",
+      "contact-input-phone",
+      "contact-select-service",
+      "contact-select-budget",
+      "contact-input-details",
+      "contact-submit-btn",
+      "testimonial-submit-btn"
+    ]
+  },
+  "universal_guidelines_for_main_agent": [
+    "Strictly follow the dual palette: Dark (#100D18, #211A30, #A78BFA, #FFFFFF, #B7AFC5) and Light (#FAF8FF, #EEE8F8, #7652B5, #30243D, #877D91).",
+    "Render the intertwined SP monogram with exquisite SVG craft, ensuring 'CREATIVE STUDIO' and '5555' are proudly displayed.",
+    "Do NOT use pure transparent backgrounds for navbar, dropdowns, modal sheets, or banners. Always use backdrop-blur-xl with tinted background.",
+    "Implement client-side React Router navigation for all 8 pages seamlessly.",
+    "Add animated loading intro screen and skeleton placeholders to satisfy requirements.",
+    "Ensure every interactive element has kebab-case data-testid attributes for testing.",
+    "Provide rich realistic project items across Cinematic Videos, AI Model Videos, and Website Demos with video mockups / preview modals."
+  ]
+}
