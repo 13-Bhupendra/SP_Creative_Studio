@@ -54,8 +54,8 @@ export const NAV_LINKS = [
 
 export const CONTACT = {
     email: process.env.REACT_APP_CONTACT_EMAIL || "shivpawar3722@gmail.com",
-    instagram: process.env.REACT_APP_CONTACT_INSTAGRAM || "",
-    instagramHandle: process.env.REACT_APP_CONTACT_INSTAGRAM_HANDLE || "",
+    instagram: process.env.REACT_APP_CONTACT_INSTAGRAM || "https://www.instagram.com/shiv_pawar5555?gwpx=MWozMWxtNjRuaWx4bg==",
+    instagramHandle: process.env.REACT_APP_CONTACT_INSTAGRAM_HANDLE || "shiv_pawar5555",
     location: "Chinchwad, Pune",
     phoneDisplay: process.env.REACT_APP_CONTACT_PHONE_DISPLAY || "+91 77965 36781",
     phoneRaw: process.env.REACT_APP_CONTACT_PHONE_RAW || "+917796536781",
