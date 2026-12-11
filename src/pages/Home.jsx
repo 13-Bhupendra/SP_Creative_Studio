@@ -77,7 +77,8 @@ const Hero = () => {
                 </h1>
 
                 <motion.p
-                    className="mt-7 max-w-xl text-sm leading-relaxed text-mutd sm:text-base"
+                    className="mt-7 max-w-xl text-sm leading-relaxed sm:text-base"
+                    style={{ color: "#EAE4F2" }}
                     initial={{ opacity: 0, y: 22 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.6, duration: 0.8 }}

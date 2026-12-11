@@ -5,26 +5,39 @@ import { PROJECT_CATEGORIES } from "@/data/site";
 import { useEffect, useRef, useState } from "react";
 
 export const ProjectCard = ({ project, onOpen, index = 0, showPlayIcon = true }) => {
+    const [videoReady, setVideoReady] = useState(false);
     const category = PROJECT_CATEGORIES.find((c) => c.id === project.category);
     const isWebsite = project.category === "web";
     const visual = (
         <div className={`relative overflow-hidden bg-base ${project.video ? "aspect-[9/16]" : isWebsite ? "aspect-[16/9]" : "aspect-[4/3]"}`}>
             {project.video ? (
-                <video
-                    src={project.video}
-                    poster={project.image}
-                    aria-label={`${project.title} looping preview`}
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    preload="metadata"
-                    className="h-full w-full bg-black object-contain"
-                />
+                <>
+                    <video
+                        src={project.video}
+                        poster={project.image}
+                        aria-label={`${project.title} looping preview`}
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        preload="metadata"
+                        onLoadedData={() => setVideoReady(true)}
+                        className="h-full w-full bg-black object-contain"
+                    />
+                    <FadeImage
+                        src={project.image}
+                        alt=""
+                        aria-hidden="true"
+                        showLoader
+                        visible={!videoReady}
+                        className="absolute inset-0 h-full w-full bg-black object-contain"
+                    />
+                </>
             ) : (
                 <FadeImage
                     src={project.image}
                     alt={project.title}
+                    showLoader
                     className={`h-full w-full ${isWebsite ? "object-contain" : "object-cover transition-transform duration-[time:1.1s] ease-out group-hover:scale-110"}`}
                 />
             )}

@@ -1,13 +1,47 @@
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, Instagram, MessageCircle } from "lucide-react";
+import { Phone, Mail, MapPin, Instagram, MessageCircle, ChevronDown } from "lucide-react";
+import { useState } from "react";
 import { LogoMark } from "@/components/LogoMark";
 import { NAV_LINKS, SERVICES, CONTACT } from "@/data/site";
+
+const FooterMenu = ({ title, id, children }) => {
+    const [isOpen, setIsOpen] = useState(false);
+
+    return (
+        <div>
+            <button
+                type="button"
+                aria-controls={id}
+                aria-expanded={isOpen}
+                data-testid={`footer-${id}-toggle`}
+                onClick={() => setIsOpen((open) => !open)}
+                className="flex w-full items-center justify-between text-left font-mono text-[11px] uppercase tracking-[0.3em] text-acc lg:hidden"
+            >
+                {title}
+                <ChevronDown
+                    size={15}
+                    className={`transition-transform duration-300 ease-in-out ${isOpen ? "rotate-180" : ""}`}
+                    aria-hidden="true"
+                />
+            </button>
+            <h4 className="hidden font-mono text-[11px] uppercase tracking-[0.3em] text-acc lg:block">{title}</h4>
+            <div
+                id={id}
+                className={`grid overflow-hidden transition-[grid-template-rows] duration-300 ease-in-out ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"} lg:grid-rows-[1fr]`}
+            >
+                <div className={`min-h-0 overflow-hidden transition-[visibility] duration-300 ${isOpen ? "visible" : "invisible delay-300"} lg:visible`}>
+                    {children}
+                </div>
+            </div>
+        </div>
+    );
+};
 
 export const Footer = () => {
     const year = new Date().getFullYear();
     return (
         <footer data-testid="footer" className="relative border-t hairline bg-elev/40">
-            <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 md:grid-cols-2 lg:grid-cols-12">
+            <div className="mx-auto grid max-w-7xl gap-6 px-5 py-16 sm:px-8 md:grid-cols-2 lg:grid-cols-12 lg:gap-12">
                 <div className="lg:col-span-4">
                     <LogoMark className="h-12 w-auto" />
                     <p className="mt-5 max-w-xs text-sm leading-relaxed text-mutd">
@@ -40,29 +74,31 @@ export const Footer = () => {
                 </div>
 
                 <div className="lg:col-span-2">
-                    <h4 className="font-mono text-[11px] uppercase tracking-[0.3em] text-acc">Pages</h4>
-                    <ul className="mt-5 space-y-3">
-                        {NAV_LINKS.map((l) => (
-                            <li key={l.id}>
-                                <Link to={l.to} data-testid={`footer-link-${l.id}`} className="text-sm text-body/70 transition-colors duration-300 hover:text-acc">
-                                    {l.label}
-                                </Link>
-                            </li>
-                        ))}
-                    </ul>
+                    <FooterMenu title="Pages" id="footer-pages">
+                        <ul className="mt-5 space-y-3">
+                            {NAV_LINKS.map((l) => (
+                                <li key={l.id}>
+                                    <Link to={l.to} data-testid={`footer-link-${l.id}`} className="text-sm text-body/70 transition-colors duration-300 hover:text-acc">
+                                        {l.label}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </FooterMenu>
                 </div>
 
                 <div className="lg:col-span-3">
-                    <h4 className="font-mono text-[11px] uppercase tracking-[0.3em] text-acc">Services</h4>
-                    <ul className="mt-5 space-y-3">
-                        {SERVICES.map((s) => (
-                            <li key={s.id}>
-                                <Link to={`/contact?service=${encodeURIComponent(s.title)}`} data-testid={`footer-service-${s.id}`} className="text-sm text-body/70 transition-colors duration-300 hover:text-acc">
-                                    {s.title}
-                                </Link>
-                            </li>
-                        ))}
-                    </ul>
+                    <FooterMenu title="Services" id="footer-services">
+                        <ul className="mt-5 space-y-3">
+                            {SERVICES.map((s) => (
+                                <li key={s.id}>
+                                    <Link to={`/contact?service=${encodeURIComponent(s.title)}`} data-testid={`footer-service-${s.id}`} className="text-sm text-body/70 transition-colors duration-300 hover:text-acc">
+                                        {s.title}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </FooterMenu>
                 </div>
 
                 <div className="lg:col-span-3">

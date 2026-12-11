@@ -26,7 +26,7 @@ export const CTASection = ({ title = "Have an idea? Let's make it unforgettable.
                     <h2 className="mt-6 max-w-3xl font-display text-4xl font-light leading-[1.08] sm:text-5xl lg:text-6xl">
                         {title}
                     </h2>
-                    <p className="mt-5 max-w-xl text-sm leading-relaxed text-mutd sm:text-base">{subtitle}</p>
+                    <p className="mt-5 max-w-xl text-sm leading-relaxed sm:text-base" style={{ color: "#EAE4F2" }}>{subtitle}</p>
                     <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
                         <Link
                             to="/contact"

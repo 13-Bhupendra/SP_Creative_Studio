@@ -1,15 +1,26 @@
 import { useState } from "react";
 
-export const FadeImage = ({ src, alt = "", className = "", eager = false, ...rest }) => {
-    const [loaded, setLoaded] = useState(false);
+export const FadeImage = ({ src, alt = "", className = "", eager = false, showLoader = false, visible = true, ...rest }) => {
+    const [loadedSrc, setLoadedSrc] = useState(null);
+    const loaded = loadedSrc === src;
     return (
-        <img
-            src={src}
-            alt={alt}
-            loading={eager ? "eager" : "lazy"}
-            onLoad={() => setLoaded(true)}
-            className={`${className} transition-opacity duration-700 ${loaded ? "opacity-100" : "opacity-0"}`}
-            {...rest}
-        />
+        <>
+            {showLoader && visible && (
+                <span
+                    className={`pointer-events-none absolute inset-0 bg-base transition-opacity duration-500 ${loaded ? "opacity-0" : "opacity-100"}`}
+                    aria-hidden="true"
+                >
+                    <span className="absolute inset-0 animate-pulse bg-gradient-to-r from-white/[0.02] via-white/[0.08] to-white/[0.02]" />
+                </span>
+            )}
+            <img
+                src={src}
+                alt={alt}
+                loading={eager ? "eager" : "lazy"}
+                onLoad={() => setLoadedSrc(src)}
+                className={`${className} transition-opacity duration-700 ${loaded && visible ? "opacity-100" : "opacity-0"}`}
+                {...rest}
+            />
+        </>
     );
 };
