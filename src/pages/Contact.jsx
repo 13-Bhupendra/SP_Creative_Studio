@@ -77,7 +77,7 @@ export default function Contact() {
 
             <section className="mx-auto grid max-w-7xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-5" data-testid="contact-section">
                 {/* Info cards */}
-                <div className="space-y-4 lg:col-span-2">
+                <div className="min-w-0 space-y-4 lg:col-span-2">
                     {INFO.map((item, i) => {
                         const Icon = item.icon;
                         const inner = (
@@ -120,7 +120,7 @@ export default function Contact() {
                 </div>
 
                 {/* Enquiry form */}
-                <Reveal variant="right" className="lg:col-span-3">
+                <Reveal variant="right" className="min-w-0 lg:col-span-3">
                     <div className="rounded-3xl border hairline bg-elev/50 p-8 sm:p-10" data-testid="contact-form-card">
                         <form
                             action="https://api.web3forms.com/submit"

@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
@@ -20,7 +21,19 @@ export const Reveal = ({
     ...rest
 }) => {
     const reduce = useReducedMotion();
-    const v = reduce ? { hidden: { opacity: 0 }, show: { opacity: 1 } } : VARIANTS[variant] || VARIANTS.up;
+    const [isMobile, setIsMobile] = useState(() =>
+        typeof window !== "undefined" && window.matchMedia("(max-width: 639px)").matches
+    );
+    useEffect(() => {
+        const mediaQuery = window.matchMedia("(max-width: 639px)");
+        const update = () => setIsMobile(mediaQuery.matches);
+        update();
+        mediaQuery.addEventListener("change", update);
+        return () => mediaQuery.removeEventListener("change", update);
+    }, []);
+
+    const mobileVariant = isMobile && (variant === "left" || variant === "right") ? "up" : variant;
+    const v = reduce ? { hidden: { opacity: 0 }, show: { opacity: 1 } } : VARIANTS[mobileVariant] || VARIANTS.up;
     return (
         <motion.div
             className={className}

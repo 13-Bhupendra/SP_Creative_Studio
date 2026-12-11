@@ -8,7 +8,14 @@ export const CTASection = ({ title = "Have an idea? Let's make it unforgettable.
         <Reveal variant="zoom" amount={0.25}>
             <div className="grain relative overflow-hidden rounded-[2rem] border hairline">
                 <img src={IMAGES.cta} alt="" className="absolute inset-0 h-full w-full object-cover" aria-hidden="true" />
-                <div className="absolute inset-0 bg-base/72" aria-hidden="true" />
+                <div
+                    className="absolute inset-0"
+                    style={{
+                        background:
+                            "linear-gradient(180deg, rgb(21 18 27 / 0) 0%, rgb(21 18 27 / 0.52) 20%, rgb(21 18 27 / 0.65) 52%, rgb(21 18 27 / 0.52) 82%, rgb(21 18 27 / 0) 100%)",
+                    }}
+                    aria-hidden="true"
+                />
                 <div
                     className="absolute inset-0"
                     style={{ background: "radial-gradient(640px 320px at 50% 110%, rgb(var(--accent) / 0.28), transparent 70%)" }}

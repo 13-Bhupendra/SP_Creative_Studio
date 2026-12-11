@@ -13,6 +13,11 @@ import { FadeImage } from "@/components/FadeImage";
 import { IMAGES, SERVICES, PROJECTS, TESTIMONIALS, WHY_US } from "@/data/site";
 import { cn } from "@/lib/utils";
 
+const featuredFilms = PROJECTS.filter((project) => project.category === "film").slice(0, 3);
+const featuredWebsites = PROJECTS.filter((project) =>
+    ["daksh-tours-and-travels", "akayra-lux", "bhupendra-portfolio"].includes(project.id)
+);
+
 const Hero = () => {
     const reduce = useReducedMotion();
     const ref = useRef(null);
@@ -266,8 +271,19 @@ export default function Home() {
                         </Reveal>
                     </div>
                     <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                        {PROJECTS.slice(0, 3).map((p, i) => (
-                            <ProjectCard key={p.id} project={p} index={i} onOpen={() => {}} />
+                        {featuredFilms.map((project, index) => (
+                            <ProjectCard
+                                key={project.id}
+                                project={project}
+                                index={index}
+                                onOpen={() => {}}
+                                showPlayIcon={false}
+                            />
+                        ))}
+                    </div>
+                    <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                        {featuredWebsites.map((project, index) => (
+                            <ProjectCard key={project.id} project={project} index={index} onOpen={() => {}} />
                         ))}
                     </div>
                 </div>

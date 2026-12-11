@@ -7,22 +7,31 @@ import {
     Sparkles,
 } from "lucide-react";
 
-import aboutImage from "@/assets/img/about.jpg";
+import aboutImage from "@/assets/img/about.png";
+import aiModelImage from "@/assets/img/AiModel.png";
 import aiImage from "@/assets/img/ai-1.jpg";
-import aiImageTwo from "@/assets/img/ai-2.jpg";
 import cinemaImage from "@/assets/img/cine-1.jpg";
 import cinemaImageTwo from "@/assets/img/cine-2.jpg";
 import ctaImage from "@/assets/img/cta.jpg";
+import digitalMarketingImage from "@/assets/img/digitalmarketing.png";
+import graphicsImage from "@/assets/img/graphics.png";
 import heroImage from "@/assets/img/hero.jpg";
 import webImage from "@/assets/img/web-1.png";
 import webImageTwo from "@/assets/img/web-2.png";
 import webImageThree from "@/assets/img/web-3.png";
 import webImageFour from "@/assets/img/web-4.png";
 import webImageFive from "@/assets/img/web-5.png";
+import webImageSix from "@/assets/img/web-6.png";
+import websiteImage from "@/assets/img/website.png";
+import videoEditingImage from "@/assets/img/videoedting.png";
 import videoOne from "@/assets/vdo/vdo1.mp4";
 import videoTwo from "@/assets/vdo/vdo2.mp4";
 import videoThree from "@/assets/vdo/vdo3.mp4";
 import videoFour from "@/assets/vdo/vdo4.mp4";
+import videoOneThumbnail from "@/assets/vdo/vdo1-thumb.jpg";
+import videoTwoThumbnail from "@/assets/vdo/vdo2-thumb.jpg";
+import videoThreeThumbnail from "@/assets/vdo/vdo3-thumb.jpg";
+import videoFourThumbnail from "@/assets/vdo/vdo4-thumb.jpg";
 
 export const IMAGES = {
     about: aboutImage,
@@ -44,13 +53,13 @@ export const NAV_LINKS = [
 ];
 
 export const CONTACT = {
-    email: process.env.REACT_APP_CONTACT_EMAIL || "",
+    email: process.env.REACT_APP_CONTACT_EMAIL || "shivpawar3722@gmail.com",
     instagram: process.env.REACT_APP_CONTACT_INSTAGRAM || "",
     instagramHandle: process.env.REACT_APP_CONTACT_INSTAGRAM_HANDLE || "",
     location: "Chinchwad, Pune",
-    phoneDisplay: process.env.REACT_APP_CONTACT_PHONE_DISPLAY || "",
-    phoneRaw: process.env.REACT_APP_CONTACT_PHONE_RAW || "",
-    whatsapp: process.env.REACT_APP_CONTACT_WHATSAPP || "",
+    phoneDisplay: process.env.REACT_APP_CONTACT_PHONE_DISPLAY || "+91 77965 36781",
+    phoneRaw: process.env.REACT_APP_CONTACT_PHONE_RAW || "+917796536781",
+    whatsapp: process.env.REACT_APP_CONTACT_WHATSAPP || "https://wa.me/917796536781",
 };
 
 export const SERVICES = [
@@ -60,7 +69,7 @@ export const SERVICES = [
         tagline: "Stories with a cinematic finish",
         description: "Thoughtful edits that give every frame a clear purpose and every story a polished finish.",
         bullets: ["Reels and short-form video", "Brand films", "Colour and sound polish", "Motion graphics"],
-        image: cinemaImage,
+        image: videoEditingImage,
         icon: Clapperboard,
     },
     {
@@ -78,7 +87,7 @@ export const SERVICES = [
         tagline: "New possibilities for moving image",
         description: "AI-assisted visual production shaped with a clear concept, careful direction and a human edit.",
         bullets: ["AI model concepts", "Product-led visuals", "Short-form campaigns", "Creative finishing"],
-        image: aiImage,
+        image: aiModelImage,
         icon: Sparkles,
     },
     {
@@ -87,7 +96,7 @@ export const SERVICES = [
         tagline: "Creative made to travel further",
         description: "Practical campaign creative and content support to help your brand show up consistently online.",
         bullets: ["Campaign planning", "Social content", "Creative testing", "Performance insights"],
-        image: ctaImage,
+        image: digitalMarketingImage,
         icon: Megaphone,
     },
     {
@@ -96,7 +105,7 @@ export const SERVICES = [
         tagline: "A sharper home for your brand",
         description: "Responsive, modern websites that bring your brand story and services together in one place.",
         bullets: ["Responsive websites", "Landing pages", "Website refreshes", "Performance-minded builds"],
-        image: webImage,
+        image: websiteImage,
         icon: Code2,
     },
     {
@@ -105,7 +114,7 @@ export const SERVICES = [
         tagline: "Distinctive by design",
         description: "Flexible visual systems and design assets that make your brand feel cohesive across channels.",
         bullets: ["Brand identity", "Campaign assets", "Digital collateral", "Design systems"],
-        image: cinemaImageTwo,
+        image: graphicsImage,
         icon: Palette,
     },
 ];
@@ -131,7 +140,7 @@ export const PROJECTS = [
         subtitle: "SP Creative Studio film",
         category: "film",
         video: videoOne,
-        image: cinemaImage,
+        image: videoOneThumbnail,
         tags: ["Film", "Creative"],
     },
     {
@@ -140,7 +149,7 @@ export const PROJECTS = [
         subtitle: "SP Creative Studio film",
         category: "film",
         video: videoTwo,
-        image: cinemaImageTwo,
+        image: videoTwoThumbnail,
         tags: ["Film", "Creative"],
     },
     {
@@ -149,7 +158,7 @@ export const PROJECTS = [
         subtitle: "SP Creative Studio film",
         category: "film",
         video: videoThree,
-        image: aiImage,
+        image: videoThreeThumbnail,
         tags: ["Film", "Creative"],
     },
     {
@@ -158,8 +167,17 @@ export const PROJECTS = [
         subtitle: "SP Creative Studio film",
         category: "film",
         video: videoFour,
-        image: aiImageTwo,
+        image: videoFourThumbnail,
         tags: ["Film", "Creative"],
+    },
+    {
+        id: "daksh-tours-and-travels",
+        title: "Daksh Tours & Travels",
+        subtitle: "daksh-tours-and-travels.vercel.app",
+        category: "web",
+        image: webImageSix,
+        tags: ["Website", "Travel"],
+        liveUrl: "https://daksh-tours-and-travels.vercel.app/",
     },
     {
         id: "delvoura",
